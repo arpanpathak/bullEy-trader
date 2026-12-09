@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="bullEy-trader logo">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b192c"/>
+      <stop offset="100%" stop-color="#01111f"/>
+    </linearGradient>
+    <linearGradient id="bullGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38ef7d"/>
+      <stop offset="55%" stop-color="#00d2ff"/>
+      <stop offset="100%" stop-color="#82aaff"/>
+    </linearGradient>
+    <linearGradient id="eyeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff6b6b"/>
+      <stop offset="100%" stop-color="#ff9f43"/>
+    </linearGradient>
+    <filter id="glow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Rounded Night-Owl Badge -->
+  <rect x="8" y="8" width="240" height="240" rx="52" fill="url(#bgGrad)" stroke="#1d3b53" stroke-width="4"/>
+
+  <!-- Subtle Radar Grid -->
+  <circle cx="128" cy="132" r="88" fill="none" stroke="#1d3b53" stroke-width="1.5" stroke-dasharray="4 6"/>
+  <circle cx="128" cy="132" r="62" fill="none" stroke="#1d3b53" stroke-width="2"/>
+  <circle cx="128" cy="132" r="36" fill="none" stroke="#28506e" stroke-width="2.5"/>
+
+  <!-- Precision Reticle Crosshairs -->
+  <g stroke="#5f7e97" stroke-width="2.5" stroke-linecap="round">
+    <line x1="128" y1="26" x2="128" y2="54"/>
+    <line x1="128" y1="210" x2="128" y2="232"/>
+    <line x1="24" y1="132" x2="52" y2="132"/>
+    <line x1="204" y1="132" x2="232" y2="132"/>
+  </g>
+
+  <!-- Stylized Geometric Bull Horns sweeping upward like a breakout curve -->
+  <path
+    d="M 52 78
+       C 56 44, 78 32, 92 48
+       C 84 56, 84 72, 98 84
+       L 128 96
+       L 158 84
+       C 172 72, 172 56, 164 48
+       C 178 32, 200 44, 204 78
+       C 202 104, 184 114, 164 118
+       L 128 192
+       L 92 118
+       C 72 114, 54 104, 52 78 Z"
+    fill="none"
+    stroke="url(#bullGrad)"
+    stroke-width="6.5"
+    stroke-linejoin="round"
+    stroke-linecap="round"
+    filter="url(#glow)"
+  />
+
+  <!-- Bullseye Target Core (The Eye) -->
+  <circle cx="128" cy="132" r="19" fill="#071829" stroke="url(#eyeGrad)" stroke-width="4.5" filter="url(#glow)"/>
+  <circle cx="128" cy="132" r="7.5" fill="url(#eyeGrad)"/>
+
+  <!-- Ascending Candlestick / Alpha Pulse inside Lower Frame -->
+  <g stroke-linecap="round">
+    <line x1="82" y1="206" x2="82" y2="188" stroke="#5f7e97" stroke-width="3"/>
+    <rect x="78" y="193" width="8" height="10" rx="2" fill="#5f7e97"/>
+
+    <line x1="100" y1="206" x2="100" y2="180" stroke="#82aaff" stroke-width="3"/>
+    <rect x="96" y="185" width="8" height="14" rx="2" fill="#82aaff"/>
+
+    <line x1="156" y1="206" x2="156" y2="174" stroke="#00d2ff" stroke-width="3"/>
+    <rect x="152" y="179" width="8" height="18" rx="2" fill="#00d2ff"/>
+
+    <line x1="174" y1="206" x2="174" y2="162" stroke="#38ef7d" stroke-width="3"/>
+    <rect x="170" y="168" width="8" height="24" rx="2" fill="#38ef7d"/>
+  </g>
+</svg>

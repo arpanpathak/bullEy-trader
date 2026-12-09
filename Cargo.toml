@@ -1,0 +1,38 @@
+[package]
+name = "bullEy-trader"
+version = "0.1.0"
+edition = "2024"
+description = "Algorithmic trading daemon and backtester for the Charles Schwab Trader API"
+license = "MIT"
+repository = "https://github.com/arpanpathak/bullEy-trader"
+readme = "README.md"
+keywords = ["trading", "schwab", "algotrading", "backtest", "tui"]
+categories = ["command-line-utilities", "finance"]
+
+[lib]
+name = "bulley_trader"
+path = "src/lib.rs"
+
+[[bin]]
+name = "bullEy"
+path = "src/main.rs"
+
+[dependencies]
+anyhow = "1"
+base64 = "0.22"
+chrono = { version = "0.4", features = ["serde"] }
+clap = { version = "4.5", features = ["derive", "env"] }
+crossterm = "0.28"
+ratatui = "0.29"
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "time", "sync", "signal", "fs", "net", "io-util"] }
+url = "2"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = true
+opt-level = 3
